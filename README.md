@@ -35,6 +35,12 @@ An image-forward Shopify theme project built around JSON templates, configurable
 - Includes theme tooling and automated checks documented in its repository README.
 - The project is under development; private source is not publicly accessible.
 
+## Website project
+
+### Bin Sadiq Builders
+
+Business website: [www.binsadiqbuilders.com](https://www.binsadiqbuilders.com)
+
 ## Current priorities
 
 - Refining Shopify Online Store 2.0 theme architecture and reusable sections.
@@ -45,6 +51,7 @@ An image-forward Shopify theme project built around JSON templates, configurable
 ## Connect
 
 - **GitHub:** [@AgencyWebrise](https://github.com/AgencyWebrise)
+- **Website:** [www.binsadiqbuilders.com](https://www.binsadiqbuilders.com)
 - **Collaboration:** Open a GitHub discussion or contact me through my GitHub profile.
 
 ---
